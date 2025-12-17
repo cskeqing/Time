@@ -99,9 +99,6 @@ export default function Home() {
       <section id="hero" className="h-screen flex items-center px-8 lg:px-16 bg-gradient-to-br from-pink-50 via-purple-50 to-blue-50 overflow-hidden">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
           <div className="flex-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-pink-100/50 text-purple-500 rounded-full text-sm mb-6">
-              ❤️ 温馨治愈的纪念日管理
-            </div>
             <h1 className="text-5xl lg:text-6xl font-bold mb-4">
               <span className="gradient-text">时光印记</span><br />
               <span className="text-gray-800">珍藏每一个重要时刻</span>
