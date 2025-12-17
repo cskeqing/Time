@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #9B8BB4;
+  --primary-dark: #7B6B94;
+  --primary-light: #E8E4F0;
+  --pink: #FFB7C5;
+  --pink-dark: #FF8FA3;
+  --green: #A8E6CF;
+  --yellow: #FFD93D;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FAFAFA;
+}
+
+/* 毛玻璃导航 */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* 手机浮动动画 */
+@keyframes float {
+  0%, 100% { transform: rotateY(-12deg) rotateX(5deg) translateY(0); }
+  50% { transform: rotateY(-12deg) rotateX(5deg) translateY(-15px); }
+}
+
+.phone-float {
+  animation: float 4s ease-in-out infinite;
+  transform: rotateY(-12deg) rotateX(5deg);
+}
+
+.phone-float:hover {
+  animation-play-state: paused;
+  transform: rotateY(0deg) rotateX(0deg) scale(1.02);
+}
+
+/* 渐变文字 */
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #9B8BB4 0%,
+    #FFB7C5 25%,
+    #9B8BB4 50%,
+    #FFB7C5 75%,
+    #9B8BB4 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-shimmer 4s ease-in-out infinite;
+}
+
+@keyframes gradient-shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+/* 光影流动文字 */
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #fff 0%,
+    #fff 40%,
+    rgba(255,255,255,0.5) 50%,
+    #fff 60%,
+    #fff 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}

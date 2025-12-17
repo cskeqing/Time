@@ -1,0 +1,21 @@
+{
+  "name": "时光印记",
+  "short_name": "时光印记",
+  "description": "珍藏每一个重要时刻 - 家庭纪念日管理",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#9B8BB4",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
